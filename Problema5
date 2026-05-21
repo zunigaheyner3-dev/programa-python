@@ -1,0 +1,30 @@
+def calcular_horas(horas):
+    total = sum(horas)
+
+    if total > 40:
+        estado = "Sobretiempo"
+    else:
+        estado = "Horario Estándar"
+
+    return total, estado
+
+
+recursos = [
+    ["Ana",8,8,9,8,8],
+    ["Carlos",7,8,7,8,7],
+    ["Luis",10,9,8,9,8],
+    ["Maria",6,7,8,7,6]
+]
+
+print("REPORTE SEMANAL DE HORAS\n")
+
+for recurso in recursos:
+    nombre = recurso[0]
+    horas = recurso[1:]
+
+    total, estado = calcular_horas(horas)
+
+    print("Nombre:", nombre)
+    print("Total horas:", total)
+    print("Clasificación:", estado)
+    print("----------------------")
